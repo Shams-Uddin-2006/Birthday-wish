@@ -1,0 +1,211 @@
+body {
+    background-color: #e7c1be;  
+    overflow: hidden; 
+}
+
+.decoration{
+    position: absolute;
+    width: 100%;
+    height: auto;
+    top: 0%;
+    margin-top: 0%;
+    border-top: 0cap;
+}
+
+
+
+.div2 {
+    position: relative;
+    text-align: center;
+    top: 225px;
+  font-family: "Rouge Script", cursive;
+  margin-top: 0;
+  font-size: 250%;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.div2 >h1{
+    top: 0px;
+    margin-top: 0;
+    color: #0D1321;
+    text-shadow: 
+    0 0 5px #ccc1c0,
+    0 0 20px #946b68
+    ;
+}
+
+footer{
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%); 
+}
+
+footer > h1{
+  font-family: "Delius Swash Caps", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@keyframes glow{
+    from{
+        text-shadow: 
+        0 0 5px #fff,
+        0 0 10px #fd76c9
+        ;
+    }
+    to {
+        text-shadow: 
+        0 0 10px #fff,
+        0 0 30px #fa06fa
+        ;
+    }
+}
+
+.glow-text{
+    animation: glow 1s ease-in-out infinite alternate;
+}
+
+@keyframes float{
+    0% { 
+        bottom: -450px; 
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% { bottom: 100vh;  opacity: 0;}
+}
+
+.ballons{
+    position: absolute;
+    bottom: -100px;
+    width: 400px;
+    animation: float 8s linear infinite;
+}
+
+.box{
+    width: 300px;
+    height: 300px;
+    perspective: 1000px;
+    left: 40px;
+    bottom: 100px;
+    position: absolute;
+
+}
+
+.inner-box{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.box:hover .inner-box{
+    transform: rotateY(180deg);
+}
+
+.front-part, .back-part{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.front-part{
+    text-align: center;
+    background-color: #E27396;
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.back-part{
+    position: relative;
+    top: 0px;
+    transform: rotateY(180deg);
+    text-align: center;
+    background-color: #EA9AB2;
+    width: 100%;
+    height: 100%;
+    font-size: 18px;
+}
+
+
+.box1{
+    width: 300px;
+    height: 300px;
+    perspective: 1000px;
+    right: 40px;
+    bottom: 100px;
+    position: absolute;
+
+}
+
+.inner-box1{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.box1:hover .inner-box1{
+    transform: rotateY(180deg);
+}
+
+.front-part1, .back-part1{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.front-part1{
+    text-align: center;
+    background-color: #E27396;
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.back-part1{
+    transform: rotateY(180deg);
+    text-align: center;
+    background-color: #EA9AB2;
+    font-size: 20px;
+}
+
+.back-part, .back-part1 {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#days{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 15%;
+    font-family: "Delius Swash Caps", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+}
+
+audio{
+    position: absolute;
+    right: 3%;
+    bottom: 3%;
+}
